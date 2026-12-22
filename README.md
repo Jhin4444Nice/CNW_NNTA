@@ -437,7 +437,7 @@ Trong các phiên bản tiếp theo, hệ thống có thể được mở rộng
 
 ---
 
-# 13. Tác giả
+# 13. Tác giả.
 
 **Dự án:** Hệ thống Quản lý Đồ án Tốt nghiệp
 
